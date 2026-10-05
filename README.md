@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm currently 4th semester student at D3 Computer Technology, Telkom University
+I'm currently 5th semester student at D3 Computer Technology, Telkom University
 
 ### My tool and language
 Mainly doing Embedded System and IoT:
